@@ -160,6 +160,7 @@
       transform: translateX(-150%);
       opacity: 0;
     }
+    
 
     /* PRODUCTS */
     .title h2 {
@@ -330,7 +331,9 @@
       .fotter-input input {
         width: 55%;
       }
-
+      #cat3 img{
+        height: 110px;
+      }
       #search-btn {
         width: 120px;
       }
