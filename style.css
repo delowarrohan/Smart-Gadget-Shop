@@ -323,7 +323,9 @@
       .Categories-card img {
         width: 80px;
       }
-
+       .Categories-card:hover img {
+      transform: translateX(-130px);
+    }
       .Shoes-card img {
         width: 200px;
       }
